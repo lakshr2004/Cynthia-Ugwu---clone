@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: lighter;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+}
+
+
+#cursor {
+    width: 18px;
+    height: 18px;
+    position: absolute;
+    background-color: white;
+    border-radius: 50%;
+    z-index: 999999999;
+    transition: all linear 0.3s;
+    mix-blend-mode: difference;
+}
+
+#main {
+    width: 100vw;
+    height: auto;
+}
+
+
+#hero {
+    width: 100%;
+    height: 100vh;
+    color: white;
+    position: relative;
+
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 30px;
+    width: 100%;
+}
+
+.navbar a {
+    color: white;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+.heading {
+    margin-top: 30px;
+}
+
+.bounding {
+    width: fit-content;
+    overflow: hidden;
+}
+
+.bounding .boundingElem {
+    transform: translateY(100%);
+}
+
+.heading h1 {
+    font-size: 10vw;
+    opacity: 0.7;
+    line-height: .9;
+    margin-left: 28px;
+}
+
+.heading #secondh1 {
+    margin-left: 170px;
+}
+
+#blockText {
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+#blockText h5 {
+    text-align: right;
+}
+
+.secondHeading {
+    margin-top: 120px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+.secondHeading h5 {
+    text-align: right;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.lastHeading {
+    bottom: 1%;
+    position: absolute;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+.lastHeading a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.scrolling {
+    display: flex;
+    gap: 5px;
+}
+
+.lastHeading .circle {
+    height: 18px;
+    width: 18px;
+    background-color: rgb(135, 135, 129);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+#products {
+    width: 95%;
+    height: 90%;
+    color: white;
+    padding-right: 6vw;
+    padding-left: 40px;
+    padding-top: 97px;
+}
+
+.element {
+    width: 100%;
+    border-bottom: 1px solid white;
+    border-top: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 3.7vw;
+    padding-bottom: 3.7vw;
+    padding-right: 3vw;
+    position: relative;
+}
+
+.element h1 {
+    font-size: 7.5vw;
+    opacity: 0.6;
+}
+
+.element h5 {
+    color: white;
+}
+    
+.element img {
+    opacity: 0;
+    pointer-events: none;
+    border-radius: 20px;
+    height: 140%;
+    width: 25vw;
+    z-index: 999;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    transition: opacity 0.3s ease, transform 0.2s ease;
+}
+
+
+
+
+
+
+#about {
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 40vw;
+    padding-right: 5vw;
+    height: 85vh;
+    margin-top: 200px;
+
+}
+
+.imgAbout {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+}
+
+.imgAbout img {
+    height: 150px;
+    width: 150px;
+}
+
+.textAbout {
+    width: 23rem;
+    line-height: 1.3;
+}
+
+.textAbout p {
+    font-size: 10px;
+    opacity: 0.7;
+    margin: 10px;
+}
+
+.textAbout #textAbouth1 {
+    font-size: 14px;
+    opacity: 1;
+}
+
+button {
+    background-color: black;
+    border-radius: 20px;
+    padding: 4px 7px;
+    border: 2px solid white;
+    opacity: 1;
+}
+
+button a {
+    color: white;
+    text-decoration: none;
+}
+
+
+
+
+#last {
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    padding: 20px;
+    position: relative;
+    bottom: 2%;
+}
+
+#last .lastbox1 {
+    display: flex;
+    gap: 10px;
+    font-size: 16px;
+}
+
+#last .lastbox2 {
+    display: flex;
+    gap: 30px;
+}
+
+#last .lastbox2 a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+
+
